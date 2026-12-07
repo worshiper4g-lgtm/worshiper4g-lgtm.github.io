@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://worshiper4g-lgtm.github.io/sitemap.xml
